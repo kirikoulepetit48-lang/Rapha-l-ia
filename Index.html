@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mon site</title>
+  <meta name="description" content="Un site statique simple et responsive." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="#">MonSite</a>
+      <button id="navToggle" class="nav-toggle" aria-label="Ouvrir le menu">☰</button>
+      <nav id="mainNav" class="main-nav">
+        <ul>
+          <li><a href="#home">Accueil</a></li>
+          <li><a href="#features">Fonctionnalités</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Bienvenue sur MonSite</h1>
+        <p>Un site statique moderne, léger et facile à déployer.</p>
+        <p><a class="btn" href="#features">Découvrir</a></p>
+      </div>
+    </section>
+
+    <section id="features" class="features container">
+      <h2>Fonctionnalités</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Responsive</h3>
+          <p>Conçu pour s'adapter à tous types d'écrans.</p>
+        </article>
+        <article class="card">
+          <h3>Léger</h3>
+          <p>HTML/CSS/JS minimal pour de bonnes performances.</p>
+        </article>
+        <article class="card">
+          <h3>Facile à déployer</h3>
+          <p>Compatible GitHub Pages, Netlify, Vercel, AWS S3.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>À propos</h2>
+      <p>Ce template est un point de départ pour ton projet. Personnalise le contenu, les couleurs et ajoute des pages si besoin.</p>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <form id="contactForm">
+        <label>
+          Nom
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn">Envoyer</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> MonSite — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
